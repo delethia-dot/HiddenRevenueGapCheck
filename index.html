@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Hidden Revenue Gap Check — Ink &amp; Prosper</title>
 <meta name="description" content="A quick, interactive check from Ink &amp; Prosper to help service-based businesses uncover hidden revenue leaks, customer response gaps, and everyday friction costing them time and money." />
-<meta name="theme-color" content="#1B2D3F" />
+<meta name="theme-color" content="#1F2A44" />
 
 <meta property="og:type" content="website" />
 <meta property="og:title" content="Hidden Revenue Gap Check — Ink &amp; Prosper" />
@@ -24,19 +24,19 @@
 
 <style>
   :root{
-    --navy:#1B2D3F;
-    --navy-2:#22384C;
-    --teal:#0F6B5E;
-    --teal-soft:#E7F1EE;
-    --teal-bg:#EAF2EE;
-    --teal-bg-2:#DCEAE5;
+    --navy:#1F2A44;
+    --navy-2:#27355A;
+    --teal:#2F8F8B;
+    --teal-soft:#E3F1F0;
+    --teal-bg:#E6F1F0;
+    --teal-bg-2:#D5E9E7;
     --gold:#C9A24D;
     --gold-deep:#B58A36;
     --body:#4A5764;
     --line:#D8E2DE;
     --card:#FFFFFF;
     --page:#FFFFFF;
-    --footer:#142536;
+    --footer:#18213A;
   }
   *,*::before,*::after{box-sizing:border-box}
   html,body{margin:0;padding:0}
@@ -85,6 +85,12 @@
   }
 
   header.site{ padding:28px 0 8px; }
+  header.site{ display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap; }
+  .site-links{ display:flex; align-items:center; gap:14px; flex-wrap:wrap; }
+  .site-links .back{ color:var(--teal); font-weight:700; font-size:15px; text-decoration:none; }
+  .site-links .back:hover{ text-decoration:underline; }
+  .site-links .book{ background:var(--gold); color:var(--navy); font-weight:700; font-size:14px; text-decoration:none; padding:9px 16px; border-radius:999px; white-space:nowrap; }
+  .site-links .book:hover{ background:var(--gold-deep); color:#fff; }
   .brand{
     display:inline-flex;
     flex-direction:column;
@@ -413,6 +419,10 @@
           <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHgAAAB4CAIAAAC2BqGFAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAFUGlUWHRYTUw6Y29tLmFkb2JlLnhtcAAAAAAAPD94cGFja2V0IGJlZ2luPSfvu78nIGlkPSdXNU0wTXBDZWhpSHpyZVN6TlRjemtjOWQnPz4KPHg6eG1wbWV0YSB4bWxuczp4PSdhZG9iZTpuczptZXRhLyc+CjxyZGY6UkRGIHhtbG5zOnJkZj0naHR0cDovL3d3dy53My5vcmcvMTk5OS8wMi8yMi1yZGYtc3ludGF4LW5zIyc+CgogPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9JycKICB4bWxuczpBdHRyaWI9J2h0dHA6Ly9ucy5hdHRyaWJ1dGlvbi5jb20vYWRzLzEuMC8nPgogIDxBdHRyaWI6QWRzPgogICA8cmRmOlNlcT4KICAgIDxyZGY6bGkgcmRmOnBhcnNlVHlwZT0nUmVzb3VyY2UnPgogICAgIDxBdHRyaWI6Q3JlYXRlZD4yMDI2LTA1LTI1PC9BdHRyaWI6Q3JlYXRlZD4KICAgICA8QXR0cmliOkRhdGE+eyZxdW90O2RvYyZxdW90OzomcXVvdDtEQUhJTkhkV3ZIQSZxdW90OywmcXVvdDt1c2VyJnF1b3Q7OiZxdW90O1VBRXRCTnVxaFFvJnF1b3Q7LCZxdW90O2JyYW5kJnF1b3Q7OiZxdW90O0JBRXRCSk5ESHBBJnF1b3Q7fTwvQXR0cmliOkRhdGE+CiAgICAgPEF0dHJpYjpFeHRJZD4xZTAxMTRkOS0zMDBlLTQwYjctYTI3MS0yMDcxMTg1MTNjZWQ8L0F0dHJpYjpFeHRJZD4KICAgICA8QXR0cmliOkZiSWQ+NTI1MjY1OTE0MTc5NTgwPC9BdHRyaWI6RmJJZD4KICAgICA8QXR0cmliOlRvdWNoVHlwZT4yPC9BdHRyaWI6VG91Y2hUeXBlPgogICAgPC9yZGY6bGk+CiAgIDwvcmRmOlNlcT4KICA8L0F0dHJpYjpBZHM+CiA8L3JkZjpEZXNjcmlwdGlvbj4KCiA8cmRmOkRlc2NyaXB0aW9uIHJkZjphYm91dD0nJwogIHhtbG5zOmRjPSdodHRwOi8vcHVybC5vcmcvZGMvZWxlbWVudHMvMS4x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" alt="Ink &amp; Prosper" />
           <span class="tagline">AI STRATEGY. SMARTER GROWTH.</span>
         </a>
+        <nav class="site-links" aria-label="Ink &amp; Prosper">
+          <a class="back" href="https://inkandprosper.com/see-whats-possible/">&larr; Back to Ink &amp; Prosper</a>
+          <a class="book" href="https://rebrand.ly/IP-Delethia-Calendar" target="_blank" rel="noopener">Book a call</a>
+        </nav>
       </header>
 
       <main>
@@ -433,12 +443,12 @@
         <aside class="card" aria-label="What you'll uncover">
           <div class="icon-wrap" aria-hidden="true">
             <svg viewBox="0 0 100 100" width="78" height="78" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <circle cx="42" cy="42" r="24" stroke="#0F6B5E" stroke-width="3.5"/>
-              <line x1="60" y1="60" x2="80" y2="80" stroke="#0F6B5E" stroke-width="5" stroke-linecap="round"/>
-              <text x="42" y="50" text-anchor="middle" font-family="Lato, sans-serif" font-weight="700" font-size="22" fill="#0F6B5E">$</text>
-              <line x1="72" y1="20" x2="78" y2="14" stroke="#D4A24C" stroke-width="2.4" stroke-linecap="round"/>
-              <line x1="76" y1="28" x2="84" y2="28" stroke="#D4A24C" stroke-width="2.4" stroke-linecap="round"/>
-              <line x1="68" y1="14" x2="68" y2="6" stroke="#D4A24C" stroke-width="2.4" stroke-linecap="round"/>
+              <circle cx="42" cy="42" r="24" stroke="#2F8F8B" stroke-width="3.5"/>
+              <line x1="60" y1="60" x2="80" y2="80" stroke="#2F8F8B" stroke-width="5" stroke-linecap="round"/>
+              <text x="42" y="50" text-anchor="middle" font-family="Lato, sans-serif" font-weight="700" font-size="22" fill="#2F8F8B">$</text>
+              <line x1="72" y1="20" x2="78" y2="14" stroke="#C9A24D" stroke-width="2.4" stroke-linecap="round"/>
+              <line x1="76" y1="28" x2="84" y2="28" stroke="#C9A24D" stroke-width="2.4" stroke-linecap="round"/>
+              <line x1="68" y1="14" x2="68" y2="6" stroke="#C9A24D" stroke-width="2.4" stroke-linecap="round"/>
             </svg>
           </div>
           <h2>Uncover what's<br/>holding your business back</h2>
@@ -481,10 +491,10 @@
           <div class="feature">
             <div class="ico" aria-hidden="true">
               <svg viewBox="0 0 64 64" fill="none">
-                <path d="M10 14h36a4 4 0 0 1 4 4v22a4 4 0 0 1-4 4H26l-10 9V44h-6a4 4 0 0 1-4-4V18a4 4 0 0 1 4-4z" stroke="#0F6B5E" stroke-width="2.5" stroke-linejoin="round"/>
-                <circle cx="22" cy="29" r="2.2" fill="#0F6B5E"/>
-                <circle cx="30" cy="29" r="2.2" fill="#0F6B5E"/>
-                <circle cx="38" cy="29" r="2.2" fill="#0F6B5E"/>
+                <path d="M10 14h36a4 4 0 0 1 4 4v22a4 4 0 0 1-4 4H26l-10 9V44h-6a4 4 0 0 1-4-4V18a4 4 0 0 1 4-4z" stroke="#2F8F8B" stroke-width="2.5" stroke-linejoin="round"/>
+                <circle cx="22" cy="29" r="2.2" fill="#2F8F8B"/>
+                <circle cx="30" cy="29" r="2.2" fill="#2F8F8B"/>
+                <circle cx="38" cy="29" r="2.2" fill="#2F8F8B"/>
               </svg>
             </div>
             <div class="label">Evaluate Your<br/>Customer Experience</div>
@@ -492,9 +502,9 @@
           <div class="feature">
             <div class="ico" aria-hidden="true">
               <svg viewBox="0 0 64 64" fill="none">
-                <circle cx="32" cy="34" r="22" stroke="#D4A24C" stroke-width="2.5"/>
-                <path d="M32 20v14l9 6" stroke="#D4A24C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-                <path d="M28 8h8" stroke="#D4A24C" stroke-width="2.5" stroke-linecap="round"/>
+                <circle cx="32" cy="34" r="22" stroke="#C9A24D" stroke-width="2.5"/>
+                <path d="M32 20v14l9 6" stroke="#C9A24D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M28 8h8" stroke="#C9A24D" stroke-width="2.5" stroke-linecap="round"/>
               </svg>
             </div>
             <div class="label">Spot Time Leaks &amp;<br/>Inefficiencies</div>
@@ -502,9 +512,9 @@
           <div class="feature">
             <div class="ico" aria-hidden="true">
               <svg viewBox="0 0 64 64" fill="none">
-                <rect x="10" y="40" width="10" height="14" rx="1.5" stroke="#0F6B5E" stroke-width="2.5"/>
-                <rect x="27" y="28" width="10" height="26" rx="1.5" stroke="#0F6B5E" stroke-width="2.5"/>
-                <rect x="44" y="16" width="10" height="38" rx="1.5" stroke="#0F6B5E" stroke-width="2.5"/>
+                <rect x="10" y="40" width="10" height="14" rx="1.5" stroke="#2F8F8B" stroke-width="2.5"/>
+                <rect x="27" y="28" width="10" height="26" rx="1.5" stroke="#2F8F8B" stroke-width="2.5"/>
+                <rect x="44" y="16" width="10" height="38" rx="1.5" stroke="#2F8F8B" stroke-width="2.5"/>
               </svg>
             </div>
             <div class="label">Uncover Missed<br/>Opportunities</div>
@@ -512,11 +522,11 @@
           <div class="feature">
             <div class="ico" aria-hidden="true">
               <svg viewBox="0 0 64 64" fill="none">
-                <circle cx="30" cy="34" r="20" stroke="#D4A24C" stroke-width="2.5"/>
-                <circle cx="30" cy="34" r="12" stroke="#D4A24C" stroke-width="2.5"/>
-                <circle cx="30" cy="34" r="4" fill="#D4A24C"/>
-                <path d="M30 34l18-18" stroke="#D4A24C" stroke-width="2.5" stroke-linecap="round"/>
-                <path d="M44 10v8h8" stroke="#D4A24C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="30" cy="34" r="20" stroke="#C9A24D" stroke-width="2.5"/>
+                <circle cx="30" cy="34" r="12" stroke="#C9A24D" stroke-width="2.5"/>
+                <circle cx="30" cy="34" r="4" fill="#C9A24D"/>
+                <path d="M30 34l18-18" stroke="#C9A24D" stroke-width="2.5" stroke-linecap="round"/>
+                <path d="M44 10v8h8" stroke="#C9A24D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
               </svg>
             </div>
             <div class="label">Get Clarity on What<br/>to Fix First</div>
